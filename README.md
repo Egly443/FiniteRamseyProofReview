@@ -1,6 +1,7 @@
 # FiniteRamsey Proof Review
 
-Lean 4 proof-review artifact for the finite Ramsey theorem `R(3,6)=18`.
+Lean 4 proof-review artifact for a small exact finite Ramsey suite, including
+the theorem `R(3,6)=18`.
 
 This repository is a clean proof-only subset. It is intended to let a human
 mathematician or Lean reviewer inspect and build the formal proof without access
@@ -9,7 +10,37 @@ commercial planning material.
 
 ## Main Theorems
 
-The headline declarations are:
+The public small-suite declarations are:
+
+```lean
+FiniteRamsey.SmallExact.number_three_three :
+  FiniteRamsey.ramseyNumber 3 3 = 6
+
+FiniteRamsey.SmallExact.number_three_four :
+  FiniteRamsey.ramseyNumber 3 4 = 9
+
+FiniteRamsey.SmallExact.number_three_five :
+  FiniteRamsey.ramseyNumber 3 5 = 14
+
+FiniteRamsey.SmallExact.number_three_six :
+  FiniteRamsey.ramseyNumber 3 6 = 18
+
+FiniteRamsey.SmallExact.number_four_four :
+  FiniteRamsey.ramseyNumber 4 4 = 18
+```
+
+The grouped declaration is:
+
+```lean
+FiniteRamsey.SmallExact.first_five_suite :
+  FiniteRamsey.ramseyNumber 3 3 = 6 ∧
+    FiniteRamsey.ramseyNumber 3 4 = 9 ∧
+      FiniteRamsey.ramseyNumber 3 5 = 14 ∧
+        FiniteRamsey.ramseyNumber 3 6 = 18 ∧
+          FiniteRamsey.ramseyNumber 4 4 = 18
+```
+
+The headline `R(3,6)=18` declarations are:
 
 ```lean
 FiniteRamsey.ramseyProperty_eighteen_three_six :
@@ -30,6 +61,11 @@ certificate.
 `R(3,6)=18` is a known classical result. The contribution here is a
 reproducible Lean formalization and certificate-checked proof artifact.
 
+## Support
+
+To support this work, use:
+https://www.paypal.com/paypalme/VbirdAI/150GBP
+
 ## Verification
 
 The project is pinned for reproducibility:
@@ -44,6 +80,7 @@ lake build
 lake env lean tests/Smoke.lean
 lake env lean test_matrix.txt
 lake env lean tests/RamseyDefinitions.lean
+lake env lean src/FiniteRamsey/SmallExact.lean
 
 for file in $(find tests/Ramsey36Imports -type f -name '*.lean' | sort); do
   lake env lean "$file"
@@ -82,6 +119,8 @@ The proof is organized as follows:
 - `src/FiniteRamsey/Certificate.lean`: lower-bound certificate infrastructure.
 - `src/FiniteRamsey/GeneratedCertificates.lean`: generated finite graph certificates.
 - `src/FiniteRamsey/SmallExamples.lean`: small exact Ramsey examples.
+- `src/FiniteRamsey/SmallExact.lean`: public theorem table for the five-result
+  small exact Ramsey suite.
 - `src/FiniteRamsey/Ramsey36/*.lean`: modular `R(3,6)=18` proof layers.
 - `src/FiniteRamsey/Ramsey36/Exact.lean`: final exact-number declarations.
 

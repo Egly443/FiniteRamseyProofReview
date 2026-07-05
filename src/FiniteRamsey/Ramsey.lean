@@ -20,6 +20,7 @@ import FiniteRamsey.Ramsey36.Normalization
 import FiniteRamsey.Ramsey36.BlueMap
 import FiniteRamsey.Ramsey36.Exact
 import FiniteRamsey.SmallExamples
+import FiniteRamsey.SmallExact
 import FiniteRamsey.Task
 import Mathlib.Data.Nat.Bitwise
 

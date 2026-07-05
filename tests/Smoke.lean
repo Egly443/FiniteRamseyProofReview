@@ -402,6 +402,13 @@ open FiniteRamsey
 #check ramseyProperty_eighteen_three_six
 #check ramseyNumber_three_six_le_eighteen
 #check ramseyNumber_three_six
+#check SmallExact.number_three_three
+#check SmallExact.number_three_four
+#check SmallExact.number_three_five
+#check SmallExact.number_three_six
+#check SmallExact.number_four_four
+#check SmallExact.triangle_row_through_six
+#check SmallExact.first_five_suite
 #check Ramsey36.localLabel
 #check Ramsey36.existsRedMapNormalizingMissingPairs
 #check Ramsey36.existsBlueMapOfRedMapNormalizes

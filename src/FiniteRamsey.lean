@@ -18,3 +18,4 @@ import FiniteRamsey.Ramsey36.Normalization
 import FiniteRamsey.Ramsey36.BlueMap
 import FiniteRamsey.Ramsey
 import FiniteRamsey.Ramsey36.Exact
+import FiniteRamsey.SmallExact

@@ -70,6 +70,13 @@ import FiniteRamsey
 #check FiniteRamsey.not_ramseyProperty_seventeen_three_six
 #check FiniteRamsey.ramseyNumber_three_six_ge_eighteen
 #check FiniteRamsey.ramseyNumber_three_six_bounds
+#check FiniteRamsey.SmallExact.number_three_three
+#check FiniteRamsey.SmallExact.number_three_four
+#check FiniteRamsey.SmallExact.number_three_five
+#check FiniteRamsey.SmallExact.number_three_six
+#check FiniteRamsey.SmallExact.number_four_four
+#check FiniteRamsey.SmallExact.triangle_row_through_six
+#check FiniteRamsey.SmallExact.first_five_suite
 #check FiniteRamsey.not_hasRedClique_pullback_of_not_hasRedClique
 #check FiniteRamsey.not_hasBlueClique_succ_pullback_of_range_subset_blueNeighbor_of_not_hasBlueClique
 #check FiniteRamsey.sum_card_inter_eq_sum_filter_card_indexed

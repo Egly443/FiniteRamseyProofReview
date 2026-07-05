@@ -41,6 +41,9 @@ jobs:
       - name: Definition examples
         run: lake env lean tests/RamseyDefinitions.lean
 
+      - name: Small exact theorem table
+        run: lake env lean src/FiniteRamsey/SmallExact.lean
+
       - name: Ramsey36 direct import smoke tests
         run: |
           for file in $(find tests/Ramsey36Imports -type f -name '*.lean' | sort); do

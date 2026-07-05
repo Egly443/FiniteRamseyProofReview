@@ -3350,6 +3350,36 @@ example : ¬ HasBlueClique paleySeventeenColoring 4 :=
 example : ramseyNumber 4 4 = 18 :=
   ramseyNumber_four_four
 
+example : ramseyNumber 3 3 = 6 :=
+  SmallExact.number_three_three
+
+example : ramseyNumber 3 4 = 9 :=
+  SmallExact.number_three_four
+
+example : ramseyNumber 3 5 = 14 :=
+  SmallExact.number_three_five
+
+example : ramseyNumber 3 6 = 18 :=
+  SmallExact.number_three_six
+
+example : ramseyNumber 4 4 = 18 :=
+  SmallExact.number_four_four
+
+example :
+    ramseyNumber 3 3 = 6 ∧
+      ramseyNumber 3 4 = 9 ∧
+        ramseyNumber 3 5 = 14 ∧
+          ramseyNumber 3 6 = 18 :=
+  SmallExact.triangle_row_through_six
+
+example :
+    ramseyNumber 3 3 = 6 ∧
+      ramseyNumber 3 4 = 9 ∧
+        ramseyNumber 3 5 = 14 ∧
+          ramseyNumber 3 6 = 18 ∧
+            ramseyNumber 4 4 = 18 :=
+  SmallExact.first_five_suite
+
 example (s : Nat) : RamseyProperty s 2 s :=
   ramseyProperty_two_left s
 
