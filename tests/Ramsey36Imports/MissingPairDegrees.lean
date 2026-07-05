@@ -1,0 +1,3 @@
+import FiniteRamsey.Ramsey36.MissingPairDegrees
+
+#check FiniteRamsey.missingCrossTwoPairLabelFinset_biUnion_eq_crossTwoPairLabel_degree_three_filter_fin_eighteen

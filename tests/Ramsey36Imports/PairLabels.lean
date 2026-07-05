@@ -1,0 +1,3 @@
+import FiniteRamsey.Ramsey36.PairLabels
+
+#check FiniteRamsey.missingCrossTwoPairLabelFinset_card_eq_two_fin_eighteen

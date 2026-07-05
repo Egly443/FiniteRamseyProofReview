@@ -1,0 +1,3 @@
+import FiniteRamsey.Ramsey36.DegreeBounds
+
+#check FiniteRamsey.redNeighborFinset_card_eq_four_or_five_of_no_red_triangle_no_blue_six

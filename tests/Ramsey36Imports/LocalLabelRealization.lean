@@ -1,0 +1,3 @@
+import FiniteRamsey.Ramsey36.LocalLabelRealization
+
+#check FiniteRamsey.exists_blueMap_labels_of_redMap_normalizes_fin_eighteen

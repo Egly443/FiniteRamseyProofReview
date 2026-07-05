@@ -1,0 +1,3 @@
+import FiniteRamsey.Ramsey36.Normalization
+
+#check FiniteRamsey.Ramsey36.existsRedMapNormalizingMissingPairs

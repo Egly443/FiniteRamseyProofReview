@@ -1,0 +1,3 @@
+import FiniteRamsey.Ramsey36.BlueInternal
+
+#check FiniteRamsey.blueNeighbor_cross_two_count_eq_eight_fin_eighteen

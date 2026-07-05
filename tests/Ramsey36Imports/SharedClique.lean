@@ -1,0 +1,3 @@
+import FiniteRamsey.Ramsey36.SharedClique
+
+#check FiniteRamsey.hasBlueClique_six_of_cross_one_blueNeighbors_share_redNeighbor_fin_eighteen

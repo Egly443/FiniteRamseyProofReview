@@ -1,0 +1,3 @@
+import FiniteRamsey.Ramsey36.MissingPairNormalization
+
+#check FiniteRamsey.exists_redMap_normalizing_missingCrossTwoPairLabelFinset_fin_eighteen

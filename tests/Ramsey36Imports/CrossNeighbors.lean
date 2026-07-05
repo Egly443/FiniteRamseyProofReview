@@ -1,0 +1,3 @@
+import FiniteRamsey.Ramsey36.CrossNeighbors
+
+#check FiniteRamsey.sum_red_cross_neighbors_eq_twelve_add_degree_five_count_fin_eighteen

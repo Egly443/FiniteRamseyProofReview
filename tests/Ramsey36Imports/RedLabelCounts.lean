@@ -1,0 +1,3 @@
+import FiniteRamsey.Ramsey36.RedLabelCounts
+
+#check FiniteRamsey.redNeighbor_cross_one_count_zero_count_eq_one_fin_eighteen

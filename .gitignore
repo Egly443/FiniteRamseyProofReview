@@ -1,0 +1,28 @@
+# Lean/Lake build output
+.lake/
+.lake-packages/
+
+# Generated cache and temporary files
+__pycache__/
+*.py[cod]
+*.olean
+*.ilean
+*.trace
+*.tmp
+tmp/
+Tmp/
+
+# Local scratch files
+input.txt
+Test.lean
+
+# Local environment/editor files
+.env
+.env.*
+.DS_Store
+.vscode/
+.idea/
+
+# Local agent metadata should not enter the proof-review repo
+.agents/
+.codex/

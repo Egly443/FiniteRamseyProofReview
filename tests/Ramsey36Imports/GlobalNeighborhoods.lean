@@ -1,0 +1,3 @@
+import FiniteRamsey.Ramsey36.GlobalNeighborhoods
+
+#check FiniteRamsey.ramseyProperty_eighteen_three_six

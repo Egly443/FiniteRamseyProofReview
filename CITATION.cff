@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this Lean proof artifact, please cite it using this metadata."
+title: "FiniteRamsey Proof Review: Lean formalization of R(3,6)=18"
+type: software
+authors:
+  - name: "Egly443"
+abstract: "A Lean 4 proof-review artifact formalizing the classical exact Ramsey number R(3,6)=18."
+repository-code: "https://github.com/Egly443/FiniteRamseyProofReview"
+version: "0.1.0"
+date-released: "2026-07-05"
+keywords:
+  - "Lean 4"
+  - "mathlib"
+  - "Ramsey theory"
+  - "formal proof"
+  - "finite combinatorics"

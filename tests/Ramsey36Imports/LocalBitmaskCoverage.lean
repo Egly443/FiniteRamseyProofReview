@@ -1,0 +1,3 @@
+import FiniteRamsey.Ramsey36.LocalBitmaskCoverage
+
+#check FiniteRamsey.ramseyThreeSixLocalMixedBlueObstruction_of_admissibleGraph

@@ -1,0 +1,3 @@
+import FiniteRamsey.Ramsey36.LocalBitmaskDecode
+
+#check FiniteRamsey.ramseyThreeSixLocalDecodedGraph_eq_graphFromEdgeListFromGraph

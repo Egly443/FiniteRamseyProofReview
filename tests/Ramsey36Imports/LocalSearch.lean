@@ -1,0 +1,3 @@
+import FiniteRamsey.Ramsey36.LocalSearch
+
+#check FiniteRamsey.ramseyThreeSixLocalAdmissible
